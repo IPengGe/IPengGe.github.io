@@ -1,0 +1,10 @@
+# Local preview artifacts
+.preview/
+node_modules/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
