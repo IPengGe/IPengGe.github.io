@@ -2,6 +2,12 @@
 
 一个纯静态的个人主页 / 作品集，使用原生 HTML、CSS 和 JavaScript 编写，无构建步骤、无第三方依赖。
 
+## 在线地址
+
+<https://ipengge.github.io/>
+
+仓库：<https://github.com/IPengGe/IPengGe.github.io>
+
 ## 文件结构
 
 ```
@@ -45,7 +51,7 @@ git commit -m "Update portfolio"
 git push
 ```
 
-推送后 GitHub 会自动重新发布，通常 1 分钟内生效。
+推送后 GitHub 会自动重新发布，通常 1 分钟内生效。如果本机网络或代理无法直连 GitHub，也可以直接在仓库网页编辑 / 上传文件，Pages 同样会自动重建。
 
 ## 说明
 
